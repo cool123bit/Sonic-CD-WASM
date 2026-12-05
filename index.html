@@ -22,20 +22,25 @@
 			}
 
 			/*noinspection CssInvalidPropertyValue,CssOverwrittenProperties*/
-			canvas {
-				height: 100%;
-				margin: auto;
-				padding: 0;
-				border: 0 none;
-				background-color: #000;
-				-ms-interpolation-mode: nearest-neighbor;
-				image-rendering: optimizeSpeed;
-				image-rendering: -webkit-optimize-contrast;
-				image-rendering: -moz-crisp-edges;
-				image-rendering: -o-crisp-edges;
-				image-rendering: crisp-edges;
-				image-rendering: pixelated;
-			}
+			
+	        canvas {
+            height: 100%;
+            margin: auto;
+            padding: 0;
+            border: 0 none;
+            background-color: #000;
+            -ms-interpolation-mode: nearest-neighbor;
+            image-rendering: optimizeSpeed;
+            image-rendering: -webkit-optimize-contrast;
+            image-rendering: -moz-crisp-edges;
+            image-rendering: -o-crisp-edges;
+            image-rendering: crisp-edges;
+            image-rendering: pixelated;
+            transform-origin: bottom left;
+            transform: scale(3);
+        }
+
+			
 
 			.spinner {
 				height: 30px;
